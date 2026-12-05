@@ -2,11 +2,11 @@ import './styles.css';
 
 /**
  * 校园狂欢节活动单 · 页面交互脚本
- * —— 入场动画 / 顶栏状态 / 分类筛选 / 12.31 当天“进行中”提示
+ * 入场动画 / 顶栏与导航高亮 / 视差 / 分类筛选 / 12.31 当天“进行中”提示
  */
 
 /* ------------------------------------------------------------------
- * 1. 滚动入场动画
+ * 1. 滚动入场动画（data-delay → CSS 变量 --delay）
  * ------------------------------------------------------------------ */
 
 const revealEls = document.querySelectorAll<HTMLElement>('[data-reveal]');
@@ -17,40 +17,90 @@ const revealObserver = new IntersectionObserver(
       if (!entry.isIntersecting) continue;
       const el = entry.target as HTMLElement;
       const delay = Number(el.dataset.delay ?? 0);
-      window.setTimeout(() => el.classList.add('is-visible'), delay);
+      el.style.setProperty('--delay', `${delay}ms`);
+      el.classList.add('is-visible');
       revealObserver.unobserve(el);
     }
   },
-  { threshold: 0.12, rootMargin: '0px 0px -40px 0px' },
+  { threshold: 0.1, rootMargin: '0px 0px -48px 0px' },
 );
 
 revealEls.forEach((el) => revealObserver.observe(el));
 
 /* ------------------------------------------------------------------
- * 2. 顶栏滚动状态
+ * 2. 顶栏状态 + Hero 视差 + 导航高亮（单个 rAF 节流滚动处理）
  * ------------------------------------------------------------------ */
 
 const header = document.querySelector<HTMLElement>('.site-header');
+const heroDecor = document.querySelector<HTMLElement>('.hero-decor');
+const navLinks = document.querySelectorAll<HTMLAnchorElement>('.nav-link[data-nav]');
+const trackedSections = Array.from(
+  document.querySelectorAll<HTMLElement>('#opening, #activities, #recommend'),
+);
 
-function updateHeaderState(): void {
-  if (!header) return;
-  header.classList.toggle('is-scrolled', window.scrollY > 8);
+function setActiveNav(id: string): void {
+  navLinks.forEach((link) => {
+    link.classList.toggle('is-active', link.dataset.nav === id);
+  });
 }
 
-updateHeaderState();
-window.addEventListener('scroll', updateHeaderState, { passive: true });
+function onScrollFrame(): void {
+  const y = window.scrollY;
+
+  if (header) {
+    header.classList.toggle('is-scrolled', y > 8);
+  }
+
+  if (heroDecor && y < 900) {
+    heroDecor.style.transform = `translate3d(0, ${Math.round(y * 0.2)}px, 0)`;
+  }
+
+  // 当前所在区块：取最后一个顶部已越过视口 45% 线的 section
+  const trigger = y + window.innerHeight * 0.45;
+  let active = '';
+  for (const section of trackedSections) {
+    if (section.offsetTop <= trigger) active = section.id;
+  }
+  setActiveNav(active);
+}
+
+let scrollTicking = false;
+
+function onScroll(): void {
+  if (scrollTicking) return;
+  scrollTicking = true;
+  window.requestAnimationFrame(() => {
+    scrollTicking = false;
+    onScrollFrame();
+  });
+}
+
+onScrollFrame();
+window.addEventListener('scroll', onScroll, { passive: true });
 
 /* ------------------------------------------------------------------
- * 3. 活动分类筛选
+ * 3. 活动分类筛选（带交错入场动效）
  * ------------------------------------------------------------------ */
 
 const filterChips = document.querySelectorAll<HTMLButtonElement>('.filter-chip');
 const activityCards = document.querySelectorAll<HTMLElement>('.activity-card');
 
 function applyFilter(filter: string): void {
+  let index = 0;
   activityCards.forEach((card) => {
     const match = filter === 'all' || card.dataset.cat === filter;
-    card.classList.toggle('is-hidden', !match);
+    if (!match) {
+      card.classList.add('is-hidden');
+      card.classList.remove('is-entering');
+      return;
+    }
+    card.classList.remove('is-hidden');
+    card.style.setProperty('--i', String(index));
+    index += 1;
+    // 重启动画：移除类 → 强制回流 → 重新添加
+    card.classList.remove('is-entering');
+    void card.offsetWidth;
+    card.classList.add('is-entering');
   });
 }
 
@@ -66,7 +116,7 @@ filterChips.forEach((chip) => {
  * ------------------------------------------------------------------ */
 
 interface TimeRange {
-  start: number; // 分钟数
+  start: number; // 当天分钟数
   end: number;
 }
 
@@ -99,7 +149,8 @@ function markLiveActivities(now: Date): void {
     card.classList.add('is-live');
     const badge = document.createElement('span');
     badge.className = 'live-badge';
-    badge.textContent = '🔥 进行中';
+    badge.innerHTML =
+      '<svg class="icon" aria-hidden="true"><use href="#i-flame"></use></svg>进行中';
     card.appendChild(badge);
   });
 }
