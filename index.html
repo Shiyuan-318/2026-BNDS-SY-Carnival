@@ -3,209 +3,339 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sy OS 项目官网：从 Scratch 伪操作系统到使用 Rust 与 NASM 编写的 64 位 Sy OS NEXT，探索桌面、平板、轻量与混合现实系统。">
-    <link rel="icon" type="image/jpeg" href="./assets/sy-os-logo.jpeg">
-    <title>Sy OS — 从想象到真实系统</title>
+    <meta name="description" content="十一顺义学校 2026 年年度狂欢节活动单：12.31 全校开狂欢，开幕式、庙会、表演、随舞、游戏专区、蹦迪、美食汇、cos 巡游，一单在手玩遍全校园。">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎉</text></svg>">
+    <title>校园狂欢节活动单 · 十一顺义学校 2026</title>
     <script>
       document.documentElement.classList.add('js');
     </script>
   </head>
   <body data-page="home">
-    <div data-site-header></div>
-    <main id="main-content">
-      <section class="home-hero">
-        <div class="home-hero-inner shell">
-          <div class="hero-copy" data-reveal>
-            <p class="eyebrow">Sy OS NEXT / 27.0 / IN DEVELOPMENT</p>
-            <h1 class="hero-title">
-              <span>不止于模拟。</span>
-              <span class="accent-line">真正启动。</span>
-            </h1>
-            <p class="hero-description">Sy OS NEXT 使用 Rust（no_std）与 NASM 编写，是一款面向 x86_64 / UEFI 的 64 位真操作系统。27.0 已具备图形桌面、23 个内置应用与手写网络协议栈。</p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="./next.html#get">获取 / 构建 NEXT</a>
-              <a class="button button-secondary" href="./next.html#preview">查看真实界面</a>
-            </div>
-            <div class="hero-meta" aria-label="Sy OS NEXT 技术信息">
-              <span>64 BIT</span>
-              <span>RUST + NASM</span>
-              <span>REAL OPERATING SYSTEM</span>
-            </div>
-          </div>
-          <div class="hero-visual" data-reveal data-delay="120">
-            <div class="next-stage">
-              <div class="stage-bar">
-                <span>NEXT 27 / DESKTOP VIEW</span>
-                <span class="stage-version">27.0 / 2026.12.31</span>
-              </div>
-              <img class="stage-image" src="./assets/sy-os-next-27.png" alt="Sy OS NEXT 27 在 QEMU 中显示桌面与个性化设置窗口" width="1922" height="1147" fetchpriority="high">
-              <div class="stage-caption">
-                <span>Sy OS NEXT 27 界面截图</span>
-                <span>官方界面截图</span>
-              </div>
-              <span class="stage-badge">REAL OS / 64 BIT</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <div class="shell metrics" aria-label="Sy OS 项目概览">
-        <div class="metric">
-          <strong class="metric-value">64</strong>
-          <span class="metric-label">位 Sy OS NEXT</span>
-        </div>
-        <div class="metric">
-          <strong class="metric-value">06</strong>
-          <span class="metric-label">个系统项目</span>
-        </div>
-        <div class="metric">
-          <strong class="metric-value">02</strong>
-          <span class="metric-label">条系统探索路径</span>
-        </div>
+    <header class="site-header" id="top">
+      <div class="shell header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-emoji" aria-hidden="true">🎉</span>
+          <span class="brand-text">十一顺义 · 狂欢节</span>
+        </a>
+        <nav class="site-nav" aria-label="页面导航">
+          <a class="nav-link" href="#opening">开幕式</a>
+          <a class="nav-link" href="#activities">活动安排</a>
+          <a class="nav-link" href="#recommend">特别推荐</a>
+        </nav>
       </div>
+    </header>
 
-      <section class="section" id="systems">
-        <div class="shell">
-          <div class="section-heading" data-reveal>
-            <p class="eyebrow">Sy OS Family / 06 Projects</p>
-            <h2 class="section-title">一个名字，<br>六种系统方向。</h2>
-            <p class="section-intro">从 Scratch 创作到 Rust 与汇编实践，从常见桌面到平板、低性能设备和混合现实设备，每个项目都有清晰的定位。</p>
+    <main id="main-content">
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <div class="hero-decor" aria-hidden="true">
+          <svg class="bunting" viewBox="0 0 1200 90" preserveAspectRatio="none" role="presentation">
+            <path d="M0 8 Q 300 40 600 18 T 1200 10" fill="none" stroke="#e2588c" stroke-width="4"/>
+            <g class="bunting-flags">
+              <path d="M40 12 L70 12 L55 44 Z" fill="#ff4d6d"/>
+              <path d="M140 18 L170 18 L155 50 Z" fill="#ffc53d"/>
+              <path d="M240 22 L270 22 L255 54 Z" fill="#2ec4b6"/>
+              <path d="M340 24 L370 24 L355 56 Z" fill="#7c5cff"/>
+              <path d="M440 22 L470 22 L455 54 Z" fill="#ff8f3a"/>
+              <path d="M540 18 L570 18 L555 50 Z" fill="#ff4d6d"/>
+              <path d="M640 15 L670 15 L655 47 Z" fill="#2ec4b6"/>
+              <path d="M740 14 L770 14 L755 46 Z" fill="#ffc53d"/>
+              <path d="M840 14 L870 14 L855 46 Z" fill="#7c5cff"/>
+              <path d="M940 12 L970 12 L955 44 Z" fill="#ff8f3a"/>
+              <path d="M1040 11 L1070 11 L1055 43 Z" fill="#ff4d6d"/>
+              <path d="M1140 10 L1170 10 L1155 42 Z" fill="#2ec4b6"/>
+            </g>
+          </svg>
+          <span class="confetti c1"></span><span class="confetti c2"></span>
+          <span class="confetti c3"></span><span class="confetti c4"></span>
+          <span class="confetti c5"></span><span class="confetti c6"></span>
+          <span class="confetti c7"></span><span class="confetti c8"></span>
+        </div>
+
+        <div class="shell hero-inner">
+          <p class="hero-eyebrow" data-reveal>十一顺义学校 · 2026 年年度狂欢节</p>
+          <h1 class="hero-title" data-reveal data-delay="60">
+            <span class="hero-date">12.31</span>
+            <span>全校开狂欢！</span>
+          </h1>
+          <p class="hero-sub" data-reveal data-delay="120">
+            从清晨的开幕式到午后 13:00，整个校园变身大型游乐场——
+            庙会、随舞、游戏专区、蹦迪、美食汇、cos 巡游……
+            一张活动单在手，玩遍每个角落。
+          </p>
+          <div class="hero-meta" data-reveal data-delay="180" aria-label="狂欢节关键信息">
+            <span class="meta-pill">📅 2026.12.31</span>
+            <span class="meta-pill">⏰ 8:00 – 13:00</span>
+            <span class="meta-pill">📍 整个校园</span>
+            <span class="meta-pill">👧 全员参加</span>
           </div>
-          <div class="systems-grid">
-            <article class="project-card project-card--next" data-reveal>
-              <div class="project-card-top">
-                <span class="project-number">01 / FLAGSHIP</span>
-                <span class="project-type">Real OS / 64 Bit</span>
-              </div>
-              <div class="project-card-body">
-                <h3 class="project-card-title">Sy OS NEXT</h3>
-                <p class="project-card-desc">使用 Rust 与 NASM 编写的 64 位 UEFI 真操作系统；27.0 具备 23 个内置应用、图形桌面与手写网络栈。</p>
-              </div>
-              <a class="project-card-link" href="./next.html">进入 NEXT 项目</a>
-              <div class="card-media" aria-hidden="true">
-                <img src="./assets/sy-os-next-27.png" alt="" width="1922" height="1147" loading="lazy">
-              </div>
-            </article>
-
-            <article class="project-card project-card--sy" data-reveal data-delay="60">
-              <div class="project-card-top">
-                <span class="project-number">02 / ORIGINAL</span>
-                <span class="project-type">Scratch</span>
-              </div>
-              <div class="project-card-body">
-                <h3 class="project-card-title">Sy OS</h3>
-                <p class="project-card-desc">整个家族的起点。一款使用 Scratch 编写的伪操作系统，提供正式版与测试版体验入口。</p>
-              </div>
-              <a class="project-card-link" href="./sy-os.html">了解 Sy OS</a>
-              <span class="card-watermark" aria-hidden="true">SY</span>
-            </article>
-
-            <article class="project-card" data-reveal>
-              <div class="project-card-top">
-                <span class="project-number">03 / TABLET</span>
-                <span class="project-type">For Pad</span>
-              </div>
-              <div class="project-card-body">
-                <h3 class="project-card-title">Sy OS for Pad</h3>
-                <p class="project-card-desc">基于 Sy OS，面向平板设备使用场景的伪操作系统项目。</p>
-              </div>
-              <a class="project-card-link" href="./pad.html">查看平板方向</a>
-              <span class="card-watermark" aria-hidden="true">PAD</span>
-            </article>
-
-            <article class="project-card" data-reveal data-delay="60">
-              <div class="project-card-top">
-                <span class="project-number">04 / LIGHTWEIGHT</span>
-                <span class="project-type">Lite</span>
-              </div>
-              <div class="project-card-body">
-                <h3 class="project-card-title">Sy OS Lite</h3>
-                <p class="project-card-desc">基于 Sy OS，面向性能较低设备的伪操作系统项目。</p>
-              </div>
-              <a class="project-card-link" href="./lite.html">查看轻量方向</a>
-              <span class="card-watermark" aria-hidden="true">LITE</span>
-            </article>
-
-            <article class="project-card" data-reveal data-delay="120">
-              <div class="project-card-top">
-                <span class="project-number">05 / MIXED REALITY</span>
-                <span class="project-type">MR OS</span>
-              </div>
-              <div class="project-card-body">
-                <h3 class="project-card-title">Sy OS Vision</h3>
-                <p class="project-card-desc">使用 Scratch 编写，面向混合现实设备的 MR OS 探索。</p>
-              </div>
-              <a class="project-card-link" href="./vision.html">进入空间界面</a>
-              <span class="card-watermark" aria-hidden="true">VISION</span>
-            </article>
-
-            <article class="project-card project-card--open" data-reveal>
-              <div class="project-card-top">
-                <span class="project-number">06 / OPEN PROJECT</span>
-                <span class="project-type">GitHub / CC BY-NC-SA 4.0</span>
-              </div>
-              <div class="project-card-body">
-                <h3 class="project-card-title">Open Sy OS</h3>
-                <p class="project-card-desc">源码开放的 Sy OS 伪操作系统项目。在 GitHub 查看代码、许可条款与项目内容。</p>
-              </div>
-              <a class="project-card-link" href="./open.html">查看开放项目</a>
-              <span class="card-watermark" aria-hidden="true">OPEN</span>
-            </article>
+          <div class="hero-actions" data-reveal data-delay="240">
+            <a class="button button-primary" href="#activities">查看活动单</a>
+            <a class="button button-secondary" href="#recommend">先看推荐榜</a>
           </div>
         </div>
       </section>
 
-      <section class="section section-bordered">
+      <!-- ============ 开幕式 ============ -->
+      <section class="section" id="opening">
         <div class="shell">
-          <div class="section-heading" data-reveal>
-            <p class="eyebrow">Two Paths / One Family</p>
-            <h2 class="section-title">伪操作系统与真 OS，<br>都是系统创作的入口。</h2>
-          </div>
-          <div class="two-paths" data-reveal>
-            <article class="path-card">
-              <span class="path-index">PATH 01 / SCRATCH</span>
-              <h3>用创作工具，<br>还原系统体验。</h3>
-              <p>Sy OS、Sy OS for Pad、Sy OS Lite、Sy OS Vision 与 Open Sy OS 以不同产品定位探索界面、设备和交互。</p>
-              <a class="text-link" href="./sy-os.html">从 Sy OS 开始</a>
-            </article>
-            <article class="path-card">
-              <span class="path-index">PATH 02 / REAL OS</span>
-              <h3>用 Rust 与 NASM，<br>走向 64 位系统。</h3>
-              <p>Sy OS NEXT 不再只是对操作系统界面的模拟，而是 Sy OS 家族面向真实操作系统的一次实践。</p>
-              <a class="text-link" href="./next.html">了解 NEXT 技术方向</a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-bordered">
-        <div class="shell">
-          <div class="author-teaser" data-reveal>
-            <img class="author-mini" src="./assets/shiyuan-avatar.jpeg" alt="Shiyuan 的头像" width="640" height="640" loading="lazy">
-            <div>
-              <p class="eyebrow">Behind The Project</p>
-              <h2>你好，我是 Shiyuan。</h2>
-              <p>Sy OS 系列项目作者，用不同技术与设备方向持续探索系统创作。</p>
+          <div class="opening-card" data-reveal>
+            <div class="opening-head">
+              <span class="opening-flag" aria-hidden="true">🌸</span>
+              <div>
+                <p class="eyebrow">开幕式 · 8:00 – 8:30</p>
+                <h2 class="section-title">狂欢从这里开始</h2>
+              </div>
             </div>
-            <a class="button button-secondary" href="./about.html">关于作者</a>
+            <ul class="opening-flow" aria-label="开幕式流程">
+              <li class="flow-chip">开场舞</li>
+              <li class="flow-arrow" aria-hidden="true">→</li>
+              <li class="flow-chip">实事求是</li>
+              <li class="flow-arrow" aria-hidden="true">→</li>
+              <li class="flow-chip">年级学生开场表演</li>
+              <li class="flow-arrow" aria-hidden="true">→</li>
+              <li class="flow-chip">全校一起跳</li>
+              <li class="flow-arrow" aria-hidden="true">→</li>
+              <li class="flow-chip flow-chip--accent">放彩带 🎊</li>
+            </ul>
           </div>
         </div>
       </section>
 
+      <!-- ============ 活动安排 ============ -->
+      <section class="section" id="activities">
+        <div class="shell">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">活动安排 · 8:30 – 13:00</p>
+            <h2 class="section-title">11 个活动，<br>承包你的一整个上午。</h2>
+            <p class="section-intro">按分类快速找到你的快乐——演出、游戏、美食、装扮，全都安排上了。</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="按分类筛选活动" data-reveal>
+            <button class="filter-chip is-active" type="button" data-filter="all">全部</button>
+            <button class="filter-chip" type="button" data-filter="show">🎪 演出舞台</button>
+            <button class="filter-chip" type="button" data-filter="game">🎮 游戏挑战</button>
+            <button class="filter-chip" type="button" data-filter="food">🍜 美食市集</button>
+            <button class="filter-chip" type="button" data-filter="art">🎨 艺术装扮</button>
+          </div>
+
+          <div class="activity-grid" id="activity-grid">
+            <article class="activity-card cat-food" data-cat="food" data-reveal>
+              <div class="card-top">
+                <span class="card-emoji" aria-hidden="true">🏮</span>
+                <span class="card-tag">美食市集</span>
+              </div>
+              <h3 class="card-title">庙会</h3>
+              <div class="card-times">
+                <span class="time-pill">8:30 – 13:00</span>
+              </div>
+              <p class="card-place">📍 综合楼二层</p>
+            </article>
+
+            <article class="activity-card cat-show" data-cat="show" data-reveal data-delay="60">
+              <div class="card-top">
+                <span class="card-emoji" aria-hidden="true">🎭</span>
+                <span class="card-tag">演出舞台</span>
+              </div>
+              <h3 class="card-title">狂欢节表演</h3>
+              <div class="card-times">
+                <span class="time-pill">8:30 – 13:00</span>
+              </div>
+              <p class="card-place">📍 综合楼报告厅</p>
+              <p class="card-desc">校园心理剧演出地点。</p>
+            </article>
+
+            <article class="activity-card cat-show" data-cat="show" data-reveal>
+              <div class="card-top">
+                <span class="card-emoji" aria-hidden="true">💃</span>
+                <span class="card-tag">演出舞台</span>
+              </div>
+              <h3 class="card-title">小舞台随舞活动</h3>
+              <div class="card-times">
+                <span class="time-pill">9:30 – 11:00</span>
+              </div>
+              <p class="card-place">📍 西操场篮球场处</p>
+            </article>
+
+            <article class="activity-card cat-art" data-cat="art" data-reveal data-delay="60">
+              <div class="card-top">
+                <span class="card-emoji" aria-hidden="true">🎨</span>
+                <span class="card-tag">艺术装扮</span>
+              </div>
+              <h3 class="card-title">艺术活动社区</h3>
+              <div class="card-times">
+                <span class="time-pill">8:30 – 13:00</span>
+              </div>
+              <p class="card-place">📍 志正楼一层艺术社区</p>
+            </article>
+
+            <article class="activity-card cat-show" data-cat="show" data-reveal>
+              <div class="card-top">
+                <span class="card-emoji" aria-hidden="true">🏛️</span>
+                <span class="card-tag">演出舞台</span>
+              </div>
+              <h3 class="card-title">博物馆演出</h3>
+              <div class="card-times">
+                <span class="time-pill time-pill--soft">时间以现场为准</span>
+              </div>
+              <p class="card-place">📍 初中处博物馆</p>
+            </article>
+
+            <article class="activity-card cat-game" data-cat="game" data-reveal data-delay="60">
+              <div class="card-top">
+                <span class="card-emoji" aria-hidden="true">🚶</span>
+                <span class="card-tag">游戏挑战</span>
+              </div>
+              <h3 class="card-title">“走走停停”</h3>
+              <div class="card-times">
+                <span class="time-pill">8:30 – 13:00</span>
+              </div>
+              <p class="card-place">📍 校园各个角落</p>
+              <p class="card-desc">狂欢节指引单上附有老师在校内拍摄的动作照片：追踪照片地点、拍出同款动作，就能到综合楼二层兑换精美礼品！</p>
+            </article>
+
+            <article class="activity-card cat-game" data-cat="game" data-reveal>
+              <div class="card-top">
+                <span class="card-emoji" aria-hidden="true">🎮</span>
+                <span class="card-tag">游戏挑战</span>
+              </div>
+              <h3 class="card-title">游戏专区</h3>
+              <div class="card-times">
+                <span class="time-pill">8:30 – 9:30</span>
+                <span class="time-pill">9:30 – 10:30</span>
+                <span class="time-pill">10:30 – 11:30</span>
+              </div>
+              <p class="card-place">📍 科学社区一层教室</p>
+              <p class="card-desc">问卷星报名，共四间教室：王者荣耀、瓦、和平精英、火影忍者。</p>
+            </article>
+
+            <article class="activity-card cat-show" data-cat="show" data-reveal data-delay="60">
+              <div class="card-top">
+                <span class="card-emoji" aria-hidden="true">🪩</span>
+                <span class="card-tag">演出舞台</span>
+              </div>
+              <h3 class="card-title">狂欢蹦迪区</h3>
+              <div class="card-times">
+                <span class="time-pill">8:30 – 13:00</span>
+              </div>
+              <p class="card-place">📍 志正楼一层舞蹈教室</p>
+            </article>
+
+            <article class="activity-card cat-game" data-cat="game" data-reveal>
+              <div class="card-top">
+                <span class="card-emoji" aria-hidden="true">👩‍🏫</span>
+                <span class="card-tag">游戏挑战</span>
+              </div>
+              <h3 class="card-title">小小老师</h3>
+              <div class="card-times">
+                <span class="time-pill time-pill--soft">时间以现场为准</span>
+              </div>
+              <p class="card-desc">化身小小老师上台讲课，找出老师们的“课堂违纪行为”，成为一位负责的优秀老师！学科可自选。</p>
+            </article>
+
+            <article class="activity-card cat-food" data-cat="food" data-reveal data-delay="60">
+              <div class="card-top">
+                <span class="card-emoji" aria-hidden="true">🍜</span>
+                <span class="card-tag">美食市集</span>
+              </div>
+              <h3 class="card-title">校园美食汇</h3>
+              <div class="card-times">
+                <span class="time-pill">10:00 – 12:30</span>
+              </div>
+              <p class="card-place">📍 学校各个食堂</p>
+              <p class="card-desc">多种丰富美食，大家快来品尝吧！</p>
+            </article>
+
+            <article class="activity-card cat-art" data-cat="art" data-reveal>
+              <div class="card-top">
+                <span class="card-emoji" aria-hidden="true">🦸</span>
+                <span class="card-tag">艺术装扮</span>
+              </div>
+              <h3 class="card-title">活力 cos 区</h3>
+              <div class="card-times">
+                <span class="time-pill">8:30 – 13:00</span>
+              </div>
+              <p class="card-place">📍 整个校园</p>
+              <p class="card-desc">化妆、服装专用地点，装扮完成后随时开逛！</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 特别推荐 ============ -->
+      <section class="section section-dark" id="recommend">
+        <div class="shell">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow eyebrow--light">特别推荐</p>
+            <h2 class="section-title">十一顺义特别推荐</h2>
+            <p class="section-intro">时间不够用？先冲这几个人气最高的活动。</p>
+          </div>
+          <ol class="rank-list" data-reveal>
+            <li class="rank-item">
+              <span class="rank-no">1</span>
+              <div class="rank-body">
+                <h3>美食庙会</h3>
+                <p>综合楼二层 · 8:30 – 13:00</p>
+              </div>
+              <span class="rank-stars" aria-label="五星推荐">⭐⭐⭐⭐⭐</span>
+            </li>
+            <li class="rank-item">
+              <span class="rank-no">2</span>
+              <div class="rank-body">
+                <h3>报告厅演出</h3>
+                <p>综合楼报告厅 · 8:30 – 13:00</p>
+              </div>
+              <span class="rank-stars" aria-label="五星推荐">⭐⭐⭐⭐⭐</span>
+            </li>
+            <li class="rank-item">
+              <span class="rank-no">3</span>
+              <div class="rank-body">
+                <h3>小小老师课堂</h3>
+                <p>学科可自选 · 时间以现场为准</p>
+              </div>
+              <span class="rank-stars" aria-label="三星推荐">⭐⭐⭐</span>
+            </li>
+            <li class="rank-item">
+              <span class="rank-no">4</span>
+              <div class="rank-body">
+                <h3>校园篮球场随舞</h3>
+                <p>西操场篮球场处 · 9:30 – 11:00</p>
+              </div>
+              <span class="rank-stars" aria-label="两星推荐">⭐⭐</span>
+            </li>
+            <li class="rank-item">
+              <span class="rank-no">5</span>
+              <div class="rank-body">
+                <h3>美食汇</h3>
+                <p>学校各个食堂 · 10:00 – 12:30</p>
+              </div>
+              <span class="rank-stars" aria-label="一星推荐">⭐</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ 底部 CTA ============ -->
       <section class="section section-bordered">
         <div class="shell">
           <div class="big-cta" data-reveal>
-            <p class="eyebrow eyebrow--next">Start Exploring</p>
-            <h2>选择一个系统，<br>开始你的 Sy OS 体验。</h2>
+            <p class="eyebrow eyebrow--next">See You There</p>
+            <h2>12.31，<br>带上这份活动单，玩遍全校园！</h2>
+            <p class="big-cta-note">记得留意指引单上的老师动作照片——找到它，礼品就是你的。</p>
             <div class="hero-actions">
-              <a class="button button-accent" href="./downloads.html">前往下载与体验</a>
-              <a class="button button-secondary button-on-dark" href="https://github.com/Shiyuan-318/Open-Sy-OS" target="_blank" rel="noopener noreferrer">访问 Open Sy OS GitHub</a>
+              <a class="button button-accent" href="#activities">回到活动安排</a>
             </div>
           </div>
         </div>
       </section>
     </main>
-    <div data-site-footer></div>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p class="footer-brand">🎉 十一顺义学校 · 2026 年年度狂欢节</p>
+        <p class="footer-note">2026.12.31 · 8:00 – 13:00 · 整个校园 · 不见不散</p>
+      </div>
+    </footer>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

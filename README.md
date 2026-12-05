@@ -1,23 +1,29 @@
-# Sy OS 官网
+# 2026 BNDS-SY Carnival · 校园狂欢节活动单
 
-Sy OS 系列项目的多页官方网站，使用 HTML、原生 TypeScript、CSS 与 Vite 构建。
+十一顺义学校 2026 年年度狂欢节（12.31）活动单网站，使用 HTML、TypeScript、CSS 与 Vite 构建。
+
+- 在线访问：<https://bnds.sy1.top>
+
+## 页面内容
+
+- **首屏**：狂欢节日期、时间、地点与全员参加提示
+- **开幕式**：8:00–8:30 流程（开场舞 → 实事求是 → 年级学生开场表演 → 全校一起跳 → 放彩带）
+- **活动安排**：11 个活动卡片，支持按「演出舞台 / 游戏挑战 / 美食市集 / 艺术装扮」筛选
+- **特别推荐**：十一顺义特别推荐榜单与星级
+
+12 月 31 日当天访问时，正在进行的活动会自动点亮「🔥 进行中」徽章。
 
 ## 本地运行
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
-## 验证与构建
+## 构建与部署
 
 ```bash
-npm run build
-npm run preview
+pnpm build
 ```
 
-生产文件输出到 `dist/`。Vite 已配置 9 个页面入口：首页、6 个项目页、下载页和作者页。
-
-## 内容说明
-
-项目截图与头像位于 `public/assets/`。NEXT 页面已补充 26.0 / 27.0 的版本差异、功能清单与构建步骤；26.0 的 ISO 通过 QQ 群发布，27.0 的 ISO 计划于 2027 年 1 月开放下载。
+推送到 `main` 分支后，GitHub Actions（`.github/workflows/deploy.yml`）会自动构建并部署到 GitHub Pages，绑定自定义域名 `bnds.sy1.top`（见根目录 `CNAME`）。
