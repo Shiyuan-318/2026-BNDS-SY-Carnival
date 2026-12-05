@@ -11,125 +11,35 @@
     </script>
   </head>
   <body data-page="home">
-    <!-- ======================= 手绘图标 sprite ======================= -->
-    <svg class="svg-sprite" aria-hidden="true" focusable="false">
-      <symbol id="i-party" viewBox="0 0 24 24">
-        <path d="M3.5 20.5l4.6-9.2 4.6 4.6-9.2 4.6z"/>
-        <path d="M13.5 3.2c1.9-.9 3.9.5 3.3 2.4-.5 1.7 2.6 1.6 2.2 3.4-.3 1.5-3.2 1.2-3.5 2.9"/>
-        <path d="M9.2 3.4c.5 1.6 2 1.7 2.8.6"/>
-        <path d="M19.4 14.6c.9.7.9 2 0 2.6"/>
-      </symbol>
-      <symbol id="i-calendar" viewBox="0 0 24 24">
-        <rect x="3.2" y="5" width="17.6" height="15.8" rx="3"/>
-        <path d="M3.2 9.8h17.6M8.2 3.2v3.4M15.8 3.2v3.4"/>
-      </symbol>
-      <symbol id="i-clock" viewBox="0 0 24 24">
-        <circle cx="12" cy="12" r="8.6"/>
-        <path d="M12 7.4V12l3.2 2"/>
-      </symbol>
-      <symbol id="i-pin" viewBox="0 0 24 24">
-        <path d="M12 21.2s6.8-5.7 6.8-11A6.8 6.8 0 0 0 5.2 10.2c0 5.3 6.8 11 6.8 11z"/>
-        <circle cx="12" cy="10.1" r="2.5"/>
-      </symbol>
-      <symbol id="i-users" viewBox="0 0 24 24">
-        <circle cx="9.2" cy="8.2" r="3.2"/>
-        <path d="M3.2 19.6c.5-3.3 2.9-5.3 6-5.3s5.5 2 6 5.3"/>
-        <path d="M16.4 5.4a3.1 3.1 0 0 1 0 5.6"/>
-        <path d="M18 14.8c1.9.7 3.1 2.4 3.4 4.8"/>
-      </symbol>
-      <symbol id="i-flower" viewBox="0 0 24 24">
-        <ellipse cx="12" cy="6.4" rx="2.5" ry="3.6"/>
-        <ellipse cx="12" cy="6.4" rx="2.5" ry="3.6" transform="rotate(72 12 12)"/>
-        <ellipse cx="12" cy="6.4" rx="2.5" ry="3.6" transform="rotate(144 12 12)"/>
-        <ellipse cx="12" cy="6.4" rx="2.5" ry="3.6" transform="rotate(216 12 12)"/>
-        <ellipse cx="12" cy="6.4" rx="2.5" ry="3.6" transform="rotate(288 12 12)"/>
-        <circle cx="12" cy="12" r="2.2"/>
-      </symbol>
-      <symbol id="i-lantern" viewBox="0 0 24 24">
-        <path d="M12 2.6v2.2"/>
-        <path d="M9.2 4.8h5.6v2H9.2z"/>
-        <path d="M8 6.8c-2.2 2.2-2.2 8.2 0 10.4h8c2.2-2.2 2.2-8.2 0-10.4z"/>
-        <path d="M12 6.8v10.4M9.2 7.4c-1 2.6-1 6.6 0 9.2M14.8 7.4c1 2.6 1 6.6 0 9.2"/>
-        <path d="M12 17.2v2.6M9.6 20.4h4.8"/>
-      </symbol>
-      <symbol id="i-mask" viewBox="0 0 24 24">
-        <path d="M3.6 7.4c2.6-1.3 5.2-1.3 8.4 0 3.2-1.3 5.8-1.3 8.4 0 .5 4.6-1.4 8.9-4.4 10-1.7.6-2.7-.5-4-.5s-2.3 1.1-4 .5c-3-1.1-4.9-5.4-4.4-10z"/>
-        <path d="M7.2 11.2c.8-.9 1.9-.9 2.7 0M14.1 11.2c.8-.9 1.9-.9 2.7 0"/>
-      </symbol>
-      <symbol id="i-dance" viewBox="0 0 24 24">
-        <circle cx="13.2" cy="4.6" r="1.9"/>
-        <path d="M12.6 8.2c-1.9.5-2.9 2-2.9 3.9l2.6 3.1-1.7 4.6"/>
-        <path d="M9.9 12.1L6.4 10.6"/>
-        <path d="M12.6 8.2c2.2.2 3.9 1.4 4.8 3.2"/>
-        <path d="M12.3 15.2l3.8 1.3 1.1 3.4"/>
-      </symbol>
-      <symbol id="i-palette" viewBox="0 0 24 24">
-        <path d="M12 3.2a8.8 8.8 0 1 0 0 17.6c1.4 0 2.2-.9 2.2-2 0-.6-.2-1-.5-1.4-.3-.4-.5-.8-.5-1.3 0-1 .8-1.8 1.8-1.8h1.3a4.9 4.9 0 0 0 4.9-4.9c0-3.5-3.9-6.2-9.2-6.2z"/>
-        <circle cx="7.6" cy="11.6" r="1"/>
-        <circle cx="10.4" cy="7.8" r="1"/>
-        <circle cx="15" cy="8.4" r="1"/>
-        <circle cx="17.6" cy="11.8" r="1"/>
-      </symbol>
-      <symbol id="i-museum" viewBox="0 0 24 24">
-        <path d="M3 21h18"/>
-        <path d="M4.6 21V10.4M9.4 21V10.4M14.6 21V10.4M19.4 21V10.4"/>
-        <path d="M2.8 10.4L12 3.4l9.2 7z"/>
-      </symbol>
-      <symbol id="i-camera" viewBox="0 0 24 24">
-        <path d="M3.6 8.4h3.1l1.5-2.2h7.6l1.5 2.2h3.1v11H3.6z"/>
-        <circle cx="12" cy="13.6" r="3.4"/>
-      </symbol>
-      <symbol id="i-gamepad" viewBox="0 0 24 24">
-        <path d="M7.2 8.8h9.6a4.9 4.9 0 0 1 4.8 5.9l-.5 2.5a2.5 2.5 0 0 1-4.3 1.2l-1.3-1.8H8.5l-1.3 1.8a2.5 2.5 0 0 1-4.3-1.2l-.5-2.5a4.9 4.9 0 0 1 4.8-5.9z"/>
-        <path d="M7.4 11.6v3M5.9 13.1h3"/>
-        <circle cx="15.6" cy="12.4" r=".9"/>
-        <circle cx="17.8" cy="14.2" r=".9"/>
-      </symbol>
-      <symbol id="i-disco" viewBox="0 0 24 24">
-        <circle cx="12" cy="12.6" r="8.2"/>
-        <path d="M3.8 12.6h16.4M12 4.4v16.4"/>
-        <path d="M5.4 7.6c1.9 1.6 4.1 2.4 6.6 2.4s4.7-.8 6.6-2.4M5.4 17.6c1.9-1.6 4.1-2.4 6.6-2.4s4.7.8 6.6 2.4"/>
-        <path d="M12 4.4V2.4"/>
-      </symbol>
-      <symbol id="i-teacher" viewBox="0 0 24 24">
-        <rect x="3" y="4.2" width="18" height="12.4" rx="2.2"/>
-        <path d="M12 16.6v3.6M8 20.2h8"/>
-        <path d="M7 8.6h5.6M7 12.2h8.6"/>
-      </symbol>
-      <symbol id="i-bowl" viewBox="0 0 24 24">
-        <path d="M3.8 12.4h16.4a8.2 8.2 0 0 1-16.4 0z"/>
-        <path d="M8.4 20.4h7.2"/>
-        <path d="M8.6 4c0 1.5 1.2 1.9 1.2 3.4M12 3.4c0 1.5 1.2 1.9 1.2 3.4M15.4 4c0 1.5 1.2 1.9 1.2 3.4"/>
-      </symbol>
-      <symbol id="i-wand" viewBox="0 0 24 24">
-        <path d="M4.4 19.6l8.4-8.4"/>
-        <path d="M15.6 3.2l1.5 3.1 3.3.4-2.5 2.3.7 3.3-3-1.7-3 1.7.7-3.3-2.5-2.3 3.3-.4z"/>
-      </symbol>
-      <symbol id="i-star" viewBox="0 0 24 24">
-        <path d="M12 3.4l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L12 16.8l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8z"/>
-      </symbol>
-      <symbol id="i-flame" viewBox="0 0 24 24">
-        <path d="M12.2 3c.5 3.2 4 4.9 4 9a4.2 4.2 0 0 1-8.4 0c0-1.6.7-2.8 1.6-3.7.2 1.4 1 2.2 2 2.6C11 8.6 11.4 5.6 12.2 3z"/>
-      </symbol>
-      <symbol id="i-arrow" viewBox="0 0 24 24">
-        <path d="M5 12h14M13.2 6.2L19 12l-5.8 5.8"/>
-      </symbol>
-      <symbol id="i-sparkle" viewBox="0 0 24 24">
-        <path d="M12 3.4l1.7 6 6 1.7-6 1.7-1.7 6-1.7-6-6-1.7 6-1.7z"/>
-      </symbol>
-    </svg>
-
     <header class="site-header" id="top">
       <div class="shell header-inner">
-        <a class="brand" href="#top">
+        <a class="brand" href="./index.html">
           <span class="brand-mark">
-            <svg class="icon" aria-hidden="true"><use href="#i-party"/></svg>
+            <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-party"/></svg>
           </span>
           <span class="brand-text">十一顺义 · 狂欢节</span>
         </a>
         <nav class="site-nav" aria-label="页面导航">
           <a class="nav-link" href="#opening" data-nav="opening">开幕式</a>
           <a class="nav-link" href="#activities" data-nav="activities">活动安排</a>
+          <div class="nav-drop" data-drop>
+            <button class="nav-link drop-btn" type="button" aria-expanded="false" aria-haspopup="true">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>
+              <span>场馆活动</span>
+              <svg class="icon icon-xs caret" aria-hidden="true"><use href="./icons.svg#i-caret"/></svg>
+            </button>
+            <div class="drop-panel" role="menu" aria-label="选择场馆">
+              <a class="drop-link" href="./places.html#zhizheng" role="menuitem"><b>志正楼</b><i>艺术社区 · 舞蹈教室</i></a>
+              <a class="drop-link" href="./places.html#boguan" role="menuitem"><b>博观楼</b><i>校园活动区域</i></a>
+              <a class="drop-link" href="./places.html#xingyuan" role="menuitem"><b>行远楼</b><i>校园活动区域</i></a>
+              <a class="drop-link" href="./places.html#paolang" role="menuitem"><b>跑廊</b><i>连接各楼的走廊</i></a>
+              <a class="drop-link" href="./places.html#dongcaochang" role="menuitem"><b>东操场</b><i>操场活动区域</i></a>
+              <a class="drop-link" href="./places.html#xicaochang" role="menuitem"><b>西操场</b><i>随舞舞台所在地</i></a>
+              <a class="drop-link" href="./places.html#zonghelou" role="menuitem"><b>综合楼</b><i>庙会 · 报告厅</i></a>
+              <a class="drop-link" href="./places.html#tiyuguan" role="menuitem"><b>体育馆</b><i>室内活动场馆</i></a>
+              <a class="drop-link" href="./places.html#canting" role="menuitem"><b>餐厅</b><i>美食汇主阵地</i></a>
+            </div>
+          </div>
           <a class="nav-link" href="#recommend" data-nav="recommend">特别推荐</a>
         </nav>
       </div>
@@ -161,8 +71,8 @@
           <span class="confetti c5"></span><span class="confetti c6"></span>
           <span class="confetti c7"></span><span class="confetti c8"></span>
           <span class="confetti c9"></span><span class="confetti c10"></span>
-          <svg class="hero-sparkle s1" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
-          <svg class="hero-sparkle s2" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+          <svg class="hero-sparkle s1" viewBox="0 0 24 24"><use href="./icons.svg#i-sparkle"/></svg>
+          <svg class="hero-sparkle s2" viewBox="0 0 24 24"><use href="./icons.svg#i-sparkle"/></svg>
         </div>
 
         <div class="shell hero-inner">
@@ -178,24 +88,57 @@
           </p>
           <div class="hero-meta" data-reveal data-delay="240" aria-label="狂欢节关键信息">
             <span class="meta-pill">
-              <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>2026.12.31
+              <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-calendar"/></svg>2026.12.31
             </span>
             <span class="meta-pill">
-              <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>8:00 – 13:00
+              <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-clock"/></svg>8:00 – 13:00
             </span>
             <span class="meta-pill">
-              <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>整个校园
+              <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>整个校园
             </span>
             <span class="meta-pill">
-              <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>全员参加
+              <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-users"/></svg>全员参加
             </span>
           </div>
           <div class="hero-actions" data-reveal data-delay="320">
             <a class="button button-primary" href="#activities">
               <span>查看活动单</span>
-              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-arrow"/></svg>
             </a>
-            <a class="button button-secondary" href="#recommend">先看推荐榜</a>
+            <a class="button button-secondary" href="#now">现在玩什么</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 当前正在进行的活动 ============ -->
+      <section class="section section-now" id="now">
+        <div class="shell">
+          <div class="now-card" data-reveal>
+            <div class="now-head">
+              <span class="now-mark">
+                <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-clock"/></svg>
+              </span>
+              <div class="now-title">
+                <p class="eyebrow">Live Now</p>
+                <h2 class="section-title">当前正在进行的活动</h2>
+              </div>
+              <div class="now-clock">
+                <span class="now-time" id="now-time">--:--</span>
+                <span class="now-state" id="now-state">正在获取</span>
+              </div>
+            </div>
+            <div class="now-body" id="now-body" aria-live="polite">
+              <noscript><p class="now-empty-tip">开启 JavaScript 后可实时查看进行中的活动。</p></noscript>
+            </div>
+            <div class="now-preview">
+              <span class="now-preview-label">还没到 12.31？点这里预览当天各时段：</span>
+              <div class="preview-btns" role="group" aria-label="预览当天时段">
+                <button class="preview-btn" type="button" data-min="495">8:15</button>
+                <button class="preview-btn" type="button" data-min="585">9:45</button>
+                <button class="preview-btn" type="button" data-min="660">11:00</button>
+                <button class="preview-btn" type="button" data-min="735">12:15</button>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -206,7 +149,7 @@
           <div class="opening-card" data-reveal>
             <div class="opening-head">
               <span class="opening-mark">
-                <svg class="icon" aria-hidden="true"><use href="#i-flower"/></svg>
+                <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-flower"/></svg>
               </span>
               <div>
                 <p class="eyebrow">开幕式 · 8:00 – 8:30</p>
@@ -216,23 +159,23 @@
             <ul class="opening-flow" aria-label="开幕式流程">
               <li class="flow-step"><span class="flow-chip">开场舞</span></li>
               <li class="flow-arrow" aria-hidden="true">
-                <svg class="icon icon-sm"><use href="#i-arrow"/></svg>
+                <svg class="icon icon-sm"><use href="./icons.svg#i-arrow"/></svg>
               </li>
               <li class="flow-step"><span class="flow-chip">实事求是</span></li>
               <li class="flow-arrow" aria-hidden="true">
-                <svg class="icon icon-sm"><use href="#i-arrow"/></svg>
+                <svg class="icon icon-sm"><use href="./icons.svg#i-arrow"/></svg>
               </li>
               <li class="flow-step"><span class="flow-chip">年级学生开场表演</span></li>
               <li class="flow-arrow" aria-hidden="true">
-                <svg class="icon icon-sm"><use href="#i-arrow"/></svg>
+                <svg class="icon icon-sm"><use href="./icons.svg#i-arrow"/></svg>
               </li>
               <li class="flow-step"><span class="flow-chip">全校一起跳</span></li>
               <li class="flow-arrow" aria-hidden="true">
-                <svg class="icon icon-sm"><use href="#i-arrow"/></svg>
+                <svg class="icon icon-sm"><use href="./icons.svg#i-arrow"/></svg>
               </li>
               <li class="flow-step">
                 <span class="flow-chip flow-chip--accent">
-                  <svg class="icon icon-sm" aria-hidden="true"><use href="#i-party"/></svg>放彩带
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-party"/></svg>放彩带
                 </span>
               </li>
             </ul>
@@ -251,19 +194,19 @@
 
           <div class="filter-bar" role="group" aria-label="按分类筛选活动" data-reveal>
             <button class="filter-chip is-active" type="button" data-filter="all">
-              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-sparkle"/></svg>全部
+              <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-sparkle"/></svg>全部
             </button>
             <button class="filter-chip" type="button" data-filter="show">
-              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-mask"/></svg>演出舞台
+              <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-mask"/></svg>演出舞台
             </button>
             <button class="filter-chip" type="button" data-filter="game">
-              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-gamepad"/></svg>游戏挑战
+              <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-gamepad"/></svg>游戏挑战
             </button>
             <button class="filter-chip" type="button" data-filter="food">
-              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-bowl"/></svg>美食市集
+              <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-bowl"/></svg>美食市集
             </button>
             <button class="filter-chip" type="button" data-filter="art">
-              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-palette"/></svg>艺术装扮
+              <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-palette"/></svg>艺术装扮
             </button>
           </div>
 
@@ -271,7 +214,7 @@
             <article class="activity-card cat-food" data-cat="food" data-reveal>
               <div class="card-top">
                 <span class="card-icon">
-                  <svg class="icon" aria-hidden="true"><use href="#i-lantern"/></svg>
+                  <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-lantern"/></svg>
                 </span>
                 <span class="card-tag">美食市集</span>
               </div>
@@ -280,14 +223,14 @@
                 <span class="time-pill">8:30 – 13:00</span>
               </div>
               <p class="card-place">
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin"/></svg>综合楼二层
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>综合楼二层
               </p>
             </article>
 
             <article class="activity-card cat-show" data-cat="show" data-reveal data-delay="60">
               <div class="card-top">
                 <span class="card-icon">
-                  <svg class="icon" aria-hidden="true"><use href="#i-mask"/></svg>
+                  <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-mask"/></svg>
                 </span>
                 <span class="card-tag">演出舞台</span>
               </div>
@@ -296,7 +239,7 @@
                 <span class="time-pill">8:30 – 13:00</span>
               </div>
               <p class="card-place">
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin"/></svg>综合楼报告厅
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>综合楼报告厅
               </p>
               <p class="card-desc">校园心理剧演出地点。</p>
             </article>
@@ -304,7 +247,7 @@
             <article class="activity-card cat-show" data-cat="show" data-reveal>
               <div class="card-top">
                 <span class="card-icon">
-                  <svg class="icon" aria-hidden="true"><use href="#i-dance"/></svg>
+                  <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-dance"/></svg>
                 </span>
                 <span class="card-tag">演出舞台</span>
               </div>
@@ -313,14 +256,14 @@
                 <span class="time-pill">9:30 – 11:00</span>
               </div>
               <p class="card-place">
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin"/></svg>西操场篮球场处
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>西操场篮球场处
               </p>
             </article>
 
             <article class="activity-card cat-art" data-cat="art" data-reveal data-delay="60">
               <div class="card-top">
                 <span class="card-icon">
-                  <svg class="icon" aria-hidden="true"><use href="#i-palette"/></svg>
+                  <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-palette"/></svg>
                 </span>
                 <span class="card-tag">艺术装扮</span>
               </div>
@@ -329,14 +272,14 @@
                 <span class="time-pill">8:30 – 13:00</span>
               </div>
               <p class="card-place">
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin"/></svg>志正楼一层艺术社区
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>志正楼一层艺术社区
               </p>
             </article>
 
             <article class="activity-card cat-show" data-cat="show" data-reveal>
               <div class="card-top">
                 <span class="card-icon">
-                  <svg class="icon" aria-hidden="true"><use href="#i-museum"/></svg>
+                  <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-museum"/></svg>
                 </span>
                 <span class="card-tag">演出舞台</span>
               </div>
@@ -345,14 +288,14 @@
                 <span class="time-pill time-pill--soft">时间以现场为准</span>
               </div>
               <p class="card-place">
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin"/></svg>初中处博物馆
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>初中处博物馆
               </p>
             </article>
 
             <article class="activity-card cat-game" data-cat="game" data-reveal data-delay="60">
               <div class="card-top">
                 <span class="card-icon">
-                  <svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>
+                  <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-camera"/></svg>
                 </span>
                 <span class="card-tag">游戏挑战</span>
               </div>
@@ -361,15 +304,15 @@
                 <span class="time-pill">8:30 – 13:00</span>
               </div>
               <p class="card-place">
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin"/></svg>校园各个角落
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>校园各个角落
               </p>
-              <p class="card-desc">狂欢节指引单上附有老师在校内拍摄的动作照片：追踪照片地点、拍出同款动作，就能到综合楼二层兑换精美礼品！</p>
+              <p class="card-desc">在同学们收到的狂欢节指引单上附有老师在校园内拍摄的各种动作照片，同学们跟随照片地点，与老师拍摄同款动作照片，便可到综合楼二层兑换精美礼品！</p>
             </article>
 
             <article class="activity-card cat-game" data-cat="game" data-reveal>
               <div class="card-top">
                 <span class="card-icon">
-                  <svg class="icon" aria-hidden="true"><use href="#i-gamepad"/></svg>
+                  <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-gamepad"/></svg>
                 </span>
                 <span class="card-tag">游戏挑战</span>
               </div>
@@ -380,15 +323,15 @@
                 <span class="time-pill">10:30 – 11:30</span>
               </div>
               <p class="card-place">
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin"/></svg>科学社区一层教室
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>科学社区一层教室
               </p>
-              <p class="card-desc">问卷星报名，共四间教室：王者荣耀、瓦、和平精英、火影忍者。</p>
+              <p class="card-desc">采取问卷星报名形式，一共有四间教室，分别游玩：王者荣耀、瓦、和平精英、火影忍者。</p>
             </article>
 
             <article class="activity-card cat-show" data-cat="show" data-reveal data-delay="60">
               <div class="card-top">
                 <span class="card-icon">
-                  <svg class="icon" aria-hidden="true"><use href="#i-disco"/></svg>
+                  <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-disco"/></svg>
                 </span>
                 <span class="card-tag">演出舞台</span>
               </div>
@@ -397,28 +340,28 @@
                 <span class="time-pill">8:30 – 13:00</span>
               </div>
               <p class="card-place">
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin"/></svg>志正楼一层舞蹈教室
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>志正楼一层舞蹈教室
               </p>
             </article>
 
             <article class="activity-card cat-game" data-cat="game" data-reveal>
               <div class="card-top">
                 <span class="card-icon">
-                  <svg class="icon" aria-hidden="true"><use href="#i-teacher"/></svg>
+                  <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-teacher"/></svg>
                 </span>
                 <span class="card-tag">游戏挑战</span>
               </div>
               <h3 class="card-title">小小老师</h3>
               <div class="card-times">
-                <span class="time-pill time-pill--soft">时间以现场为准</span>
+                <span class="time-pill time-pill--soft">时间地点以现场公布为准</span>
               </div>
-              <p class="card-desc">化身小小老师上台讲课，找出老师们的“课堂违纪行为”，成为一位负责的优秀老师！学科可自选。</p>
+              <p class="card-desc">同学们化身小小老师，在讲课中发现老师是否有“课堂违纪行为”，找出老师们的违纪行为，成为一位负责的优秀老师！（学科可自选）</p>
             </article>
 
             <article class="activity-card cat-food" data-cat="food" data-reveal data-delay="60">
               <div class="card-top">
                 <span class="card-icon">
-                  <svg class="icon" aria-hidden="true"><use href="#i-bowl"/></svg>
+                  <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-bowl"/></svg>
                 </span>
                 <span class="card-tag">美食市集</span>
               </div>
@@ -427,15 +370,15 @@
                 <span class="time-pill">10:00 – 12:30</span>
               </div>
               <p class="card-place">
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin"/></svg>学校各个食堂
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>学校各个食堂
               </p>
-              <p class="card-desc">多种丰富美食，大家快来品尝吧！</p>
+              <p class="card-desc">有多种丰富美食，大家快来品尝吧！</p>
             </article>
 
             <article class="activity-card cat-art" data-cat="art" data-reveal>
               <div class="card-top">
                 <span class="card-icon">
-                  <svg class="icon" aria-hidden="true"><use href="#i-wand"/></svg>
+                  <svg class="icon" aria-hidden="true"><use href="./icons.svg#i-wand"/></svg>
                 </span>
                 <span class="card-tag">艺术装扮</span>
               </div>
@@ -444,9 +387,9 @@
                 <span class="time-pill">8:30 – 13:00</span>
               </div>
               <p class="card-place">
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin"/></svg>整个校园
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>整个校园
               </p>
-              <p class="card-desc">化妆、服装专用地点，装扮完成后随时开逛！</p>
+              <p class="card-desc">化妆穿服装专用地点见现场指引，装扮完成后随时开逛！</p>
             </article>
           </div>
         </div>
@@ -468,11 +411,11 @@
                 <p>综合楼二层 · 8:30 – 13:00</p>
               </div>
               <span class="rank-stars" aria-label="五星推荐">
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
               </span>
             </li>
             <li class="rank-item">
@@ -482,25 +425,25 @@
                 <p>综合楼报告厅 · 8:30 – 13:00</p>
               </div>
               <span class="rank-stars" aria-label="五星推荐">
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
               </span>
             </li>
             <li class="rank-item">
               <span class="rank-no">3</span>
               <div class="rank-body">
                 <h3>小小老师课堂</h3>
-                <p>学科可自选 · 时间以现场为准</p>
+                <p>学科可自选 · 时间地点以现场公布为准</p>
               </div>
               <span class="rank-stars" aria-label="三星推荐">
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star"><use href="#i-star"/></svg>
-                <svg class="icon star"><use href="#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star"><use href="./icons.svg#i-star"/></svg>
               </span>
             </li>
             <li class="rank-item">
@@ -510,11 +453,11 @@
                 <p>西操场篮球场处 · 9:30 – 11:00</p>
               </div>
               <span class="rank-stars" aria-label="两星推荐">
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star"><use href="#i-star"/></svg>
-                <svg class="icon star"><use href="#i-star"/></svg>
-                <svg class="icon star"><use href="#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star"><use href="./icons.svg#i-star"/></svg>
               </span>
             </li>
             <li class="rank-item">
@@ -524,11 +467,11 @@
                 <p>学校各个食堂 · 10:00 – 12:30</p>
               </div>
               <span class="rank-stars" aria-label="一星推荐">
-                <svg class="icon star is-on"><use href="#i-star"/></svg>
-                <svg class="icon star"><use href="#i-star"/></svg>
-                <svg class="icon star"><use href="#i-star"/></svg>
-                <svg class="icon star"><use href="#i-star"/></svg>
-                <svg class="icon star"><use href="#i-star"/></svg>
+                <svg class="icon star is-on"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star"><use href="./icons.svg#i-star"/></svg>
+                <svg class="icon star"><use href="./icons.svg#i-star"/></svg>
               </span>
             </li>
           </ol>
@@ -545,7 +488,11 @@
             <div class="hero-actions">
               <a class="button button-accent" href="#activities">
                 <span>回到活动安排</span>
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-arrow"/></svg>
+              </a>
+              <a class="button button-accent button-accent--ghost" href="./places.html">
+                <span>按场馆浏览</span>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-pin"/></svg>
               </a>
             </div>
           </div>
@@ -556,7 +503,7 @@
     <footer class="site-footer">
       <div class="shell footer-inner">
         <p class="footer-brand">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-party"/></svg>
+          <svg class="icon icon-sm" aria-hidden="true"><use href="./icons.svg#i-party"/></svg>
           十一顺义学校 · 2026 年年度狂欢节
         </p>
         <p class="footer-note">2026.12.31 · 8:00 – 13:00 · 整个校园 · 不见不散</p>
