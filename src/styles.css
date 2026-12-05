@@ -62,6 +62,42 @@ a {
 }
 
 /* ==========================================================================
+   苹果连续圆角（Apple Continuous Corners）
+   用超椭圆 squircle 曲线替代普通圆弧：曲率从直边平滑过渡到圆角，
+   消除圆弧与直线衔接处的突变，观感更接近 iOS 系统圆角。
+   仅作用于「有限半径的圆角矩形 / 图标底」；胶囊(999px)与正圆(50%)保持原形，
+   否则超椭圆会把药丸压成方角、把圆点变成方点。
+   不支持 corner-shape 的浏览器自动降级为原有圆弧圆角（优雅降级）。
+   ========================================================================== */
+@supports (corner-shape: squircle) {
+  :where(
+    .brand-mark, .opening-card, .opening-mark, .activity-card, .card-icon,
+    .rank-item, .rank-no, .big-cta, .drop-panel, .drop-link, .now-card,
+    .now-mark, .now-item, .now-item-icon, .now-empty-tip, .place-status-tip
+  ) {
+    corner-shape: squircle;
+  }
+
+  /* squircle 在同半径下视觉收敛，半径适度放大以维持同等圆润度 */
+  .brand-mark       { border-radius: 14px; }
+  .opening-card     { border-radius: 31px; }
+  .opening-mark     { border-radius: 24px; }
+  .activity-card    { border-radius: calc(var(--radius) * 1.23); }
+  .card-icon        { border-radius: 18px; }
+  .rank-item        { border-radius: 24px; }
+  .rank-no          { border-radius: 18px; }
+  .big-cta          { border-radius: 36px; }
+  .drop-panel       { border-radius: 22px; }
+  .drop-link        { border-radius: 14px; }
+  .now-card         { border-radius: 31px; }
+  .now-mark         { border-radius: 22px; }
+  .now-item         { border-radius: 19px; }
+  .now-item-icon    { border-radius: 16px; }
+  .now-empty-tip    { border-radius: 19px; }
+  .place-status-tip { border-radius: 17px; }
+}
+
+/* ==========================================================================
    图标系统（手绘 SVG sprite）
    ========================================================================== */
 
